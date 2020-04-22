@@ -1,0 +1,5 @@
+<h1>Welcome to Core101 Wiki</h1>
+<p align='justify'>In this Wiki you will find all the documentation regarding Core101. Here we will introduce both the information related to Core101 usage and working principles. If you are interested on the usage of Core101, you should focus only this <a href="">article</a>. If you are interested on the working principles of the core, please focus on this <a href="">article</a>.</p>
+
+<h1>Bienvenidas(os) a la Wiki del Core101</h1>
+<p align='justify'>En esta Wiki usted encontrará toda la información relacionada con Core101. Acá vamos a introducir la información relacionada tanto con el uso de Core101 como sus principios de funcionamiento. Si usted está interesado en el uso de Core101, por favor refierase a este <a href="">artículo</a>. Si usted está interesado en el principio de funcionamiento del núcleo, por favot refierase a este <a href="">artículo</a>.</p>
